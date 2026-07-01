@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JAS Beauty Store</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background:#fff5f7;
+        }
+
+        header{
+            background:#ff4081;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        nav{
+            background:#333;
+            text-align:center;
+            padding:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-size:18px;
+        }
+
+        .banner img{
+            width:100%;
+            height:500px;
+            object-fit:cover;
+        }
+
+        .welcome{
+            text-align:center;
+            padding:40px;
+        }
+
+        .welcome h1{
+            color:#ff4081;
+            margin-bottom:20px;
+        }
+
+        .gallery{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            padding:30px;
+            flex-wrap:wrap;
+        }
+
+        .gallery img{
+            width:300px;
+            height:250px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+        }
+
+        .about{
+            background:white;
+            margin:30px;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px lightgray;
+        }
+
+        .about h2{
+            color:#ff4081;
+            margin-bottom:15px;
+        }
+
+        .shop-btn{
+            display:block;
+            width:200px;
+            margin:30px auto;
+            text-align:center;
+            text-decoration:none;
+            background:#ff4081;
+            color:white;
+            padding:15px;
+            border-radius:5px;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+        .slider{
+    width:100%;
+    height:500px;
+    position:relative;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    display:none;
+}
+
+
+.banner-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:#FFD700;
+    text-shadow:3px 3px 10px black;
+    z-index:100;
+}
+
+
+.banner-text h1{
+    font-size:65px;
+    font-weight:bold;
+}
+
+.banner-text p{
+    font-size:25px;
+}
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>💄 JAS Beauty Store</h1>
+
+<p>Your Beauty, Your Confidence</p>
+
+</header>
+
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<div class="slider">
+
+    <img class="slide" src="images/bannerr.jpg">
+
+    <img class="slide" src="images/banner2.jpg">
+
+    <img class="slide" src="images/banner3.jpg">
+
+    <div class="banner-text">
+
+        <h1>💄 JAS Beauty Store</h1>
+
+        <p>Premium Makeup Collection</p>
+
+    </div>
+
+</div>
+
+
+
+<div class="welcome" id="home">
+<h1>Welcome To JAS Beauty</h1>
+
+<p>
+
+Discover premium makeup products designed for every beauty lover.
+We provide quality cosmetics at affordable prices.
+
+</p>
+
+</div>
+
+<div class="gallery">
+
+<img src="images/beauty1.jpg">
+
+<img src="images/beauty2.jpg">
+
+<img src="images/beauty3.jpg">
+
+</div>
+
+
+<div class="about" id="about">
+
+
+<h2>About JAS Beauty</h2>
+
+<p>
+
+JAS Beauty is a premium cosmetics brand dedicated to helping people
+express their beauty with confidence. Our products are designed
+using quality ingredients and modern beauty trends.
+
+</p>
+
+<br>
+
+<p>
+
+Since our launch, we have focused on providing affordable and
+high-quality beauty products including lipsticks, foundations,
+kajal, eyeliners, mascaras, perfumes and more.
+
+</p>
+
+<br>
+<div class="about" id="products">
+
+<h2>Our Products</h2>
+
+<ul>
+
+<li>Ruby Red Matte Lipstick</li>
+<li>Rose Pink Gloss Lipstick</li>
+<li>Flawless Finish Foundation</li>
+<li>Silk Touch Compact Powder</li>
+<li>Rosy Glow Blush Palette</li>
+<li>Volume Boost Mascara</li>
+<li>Deep Black Kajal</li>
+<li>Midnight Black Eyeliner</li>
+<li>Glam Shine Nail Polish Set</li>
+<li>Floral Essence Perfume</li>
+
+</ul>
+
+</div>
+<br>
+<div class="about" id="contact">
+
+<h2>Contact Information</h2>
+
+<p>
+
+📍 Leh, Ladakh, India
+
+<br><br>
+
+📞 +91 98765 43210
+
+<br><br>
+
+✉ support@jasbeauty.com
+
+</p>
+
+</div>
+
+
+
+</div>
+
+<a href="index.html" class="shop-btn">
+
+Shop Now
+
+</a>
+
+<footer>
+
+<h3>JAS Beauty Store</h3>
+
+<p>Beauty Beyond Limits</p>
+
+</footer>
+<script>
+
+let slides =
+document.getElementsByClassName("slide");
+
+let currentSlide = 0;
+
+function showSlides(){
+
+    for(let i=0;i<slides.length;i++){
+
+        slides[i].style.display="none";
+
+    }
+
+    slides[currentSlide].style.display="block";
+
+    currentSlide++;
+
+    if(currentSlide >= slides.length){
+
+        currentSlide = 0;
+
+    }
+
+}
+
+showSlides();
+
+setInterval(showSlides,3000);
+
+</script>
+
+
+
+</body>
+
+</html>
